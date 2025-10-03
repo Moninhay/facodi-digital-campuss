@@ -237,4 +237,4 @@ Distribuído sob licença **MIT**. Veja `LICENSE` para mais informações.
 
 ---
 
-> **FACODI** © 2025 – Uma iniciativa de educação aberta. Sinta-se livre para usar, estudar, copiar e compartilhar ❤️
+> **FACODI** © 2025 – Uma iniciativa [Monynha Softwares](https://monynha.com) de educação aberta. Sinta-se livre para usar, estudar, copiar e compartilhar ❤️
